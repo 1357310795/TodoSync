@@ -4,7 +4,8 @@ on:
   workflow_dispatch:
   pull_request:
   schedule:
-    - cron: '0 0-14/1,22,23 * * *'
+    # 北京时间 08:00 至次日 00:00，每小时整点同步。
+    - cron: '0 0-16 * * *'
 
 permissions:
   contents: read
